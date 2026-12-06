@@ -1,5 +1,1506 @@
 {
-  "anime": [],
+  "anime": [
+    {
+      "id": "anime_0001",
+      "nome": "Personagem Anime #1",
+      "arquivo": "mp3/anime/anime_0001.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0002",
+      "nome": "Personagem Anime #2",
+      "arquivo": "mp3/anime/anime_0002.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0003",
+      "nome": "Personagem Anime #3",
+      "arquivo": "mp3/anime/anime_0003.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0004",
+      "nome": "Personagem Anime #4",
+      "arquivo": "mp3/anime/anime_0004.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0005",
+      "nome": "Personagem Anime #5",
+      "arquivo": "mp3/anime/anime_0005.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0006",
+      "nome": "Personagem Anime #6",
+      "arquivo": "mp3/anime/anime_0006.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0007",
+      "nome": "Personagem Anime #7",
+      "arquivo": "mp3/anime/anime_0007.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0008",
+      "nome": "Personagem Anime #8",
+      "arquivo": "mp3/anime/anime_0008.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0009",
+      "nome": "Personagem Anime #9",
+      "arquivo": "mp3/anime/anime_0009.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0010",
+      "nome": "Personagem Anime #10",
+      "arquivo": "mp3/anime/anime_0010.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0011",
+      "nome": "Personagem Anime #11",
+      "arquivo": "mp3/anime/anime_0011.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0012",
+      "nome": "Personagem Anime #12",
+      "arquivo": "mp3/anime/anime_0012.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0013",
+      "nome": "Personagem Anime #13",
+      "arquivo": "mp3/anime/anime_0013.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0014",
+      "nome": "Personagem Anime #14",
+      "arquivo": "mp3/anime/anime_0014.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0015",
+      "nome": "Personagem Anime #15",
+      "arquivo": "mp3/anime/anime_0015.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0016",
+      "nome": "Personagem Anime #16",
+      "arquivo": "mp3/anime/anime_0016.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0017",
+      "nome": "Personagem Anime #17",
+      "arquivo": "mp3/anime/anime_0017.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0018",
+      "nome": "Personagem Anime #18",
+      "arquivo": "mp3/anime/anime_0018.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0019",
+      "nome": "Personagem Anime #19",
+      "arquivo": "mp3/anime/anime_0019.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0020",
+      "nome": "Personagem Anime #20",
+      "arquivo": "mp3/anime/anime_0020.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0021",
+      "nome": "Personagem Anime #21",
+      "arquivo": "mp3/anime/anime_0021.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0022",
+      "nome": "Personagem Anime #22",
+      "arquivo": "mp3/anime/anime_0022.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0023",
+      "nome": "Personagem Anime #23",
+      "arquivo": "mp3/anime/anime_0023.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0024",
+      "nome": "Personagem Anime #24",
+      "arquivo": "mp3/anime/anime_0024.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0025",
+      "nome": "Personagem Anime #25",
+      "arquivo": "mp3/anime/anime_0025.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0026",
+      "nome": "Personagem Anime #26",
+      "arquivo": "mp3/anime/anime_0026.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0027",
+      "nome": "Personagem Anime #27",
+      "arquivo": "mp3/anime/anime_0027.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0028",
+      "nome": "Personagem Anime #28",
+      "arquivo": "mp3/anime/anime_0028.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0029",
+      "nome": "Personagem Anime #29",
+      "arquivo": "mp3/anime/anime_0029.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0030",
+      "nome": "Personagem Anime #30",
+      "arquivo": "mp3/anime/anime_0030.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0031",
+      "nome": "Personagem Anime #31",
+      "arquivo": "mp3/anime/anime_0031.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0032",
+      "nome": "Personagem Anime #32",
+      "arquivo": "mp3/anime/anime_0032.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0033",
+      "nome": "Personagem Anime #33",
+      "arquivo": "mp3/anime/anime_0033.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0034",
+      "nome": "Personagem Anime #34",
+      "arquivo": "mp3/anime/anime_0034.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0035",
+      "nome": "Personagem Anime #35",
+      "arquivo": "mp3/anime/anime_0035.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0036",
+      "nome": "Personagem Anime #36",
+      "arquivo": "mp3/anime/anime_0036.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0037",
+      "nome": "Personagem Anime #37",
+      "arquivo": "mp3/anime/anime_0037.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0038",
+      "nome": "Personagem Anime #38",
+      "arquivo": "mp3/anime/anime_0038.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0039",
+      "nome": "Personagem Anime #39",
+      "arquivo": "mp3/anime/anime_0039.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0040",
+      "nome": "Personagem Anime #40",
+      "arquivo": "mp3/anime/anime_0040.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0041",
+      "nome": "Personagem Anime #41",
+      "arquivo": "mp3/anime/anime_0041.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0042",
+      "nome": "Personagem Anime #42",
+      "arquivo": "mp3/anime/anime_0042.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0043",
+      "nome": "Personagem Anime #43",
+      "arquivo": "mp3/anime/anime_0043.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0044",
+      "nome": "Personagem Anime #44",
+      "arquivo": "mp3/anime/anime_0044.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0045",
+      "nome": "Personagem Anime #45",
+      "arquivo": "mp3/anime/anime_0045.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0046",
+      "nome": "Personagem Anime #46",
+      "arquivo": "mp3/anime/anime_0046.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0047",
+      "nome": "Personagem Anime #47",
+      "arquivo": "mp3/anime/anime_0047.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0048",
+      "nome": "Personagem Anime #48",
+      "arquivo": "mp3/anime/anime_0048.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0049",
+      "nome": "Personagem Anime #49",
+      "arquivo": "mp3/anime/anime_0049.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0050",
+      "nome": "Personagem Anime #50",
+      "arquivo": "mp3/anime/anime_0050.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0051",
+      "nome": "Personagem Anime #51",
+      "arquivo": "mp3/anime/anime_0051.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0052",
+      "nome": "Personagem Anime #52",
+      "arquivo": "mp3/anime/anime_0052.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0053",
+      "nome": "Personagem Anime #53",
+      "arquivo": "mp3/anime/anime_0053.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0054",
+      "nome": "Personagem Anime #54",
+      "arquivo": "mp3/anime/anime_0054.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0055",
+      "nome": "Personagem Anime #55",
+      "arquivo": "mp3/anime/anime_0055.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0056",
+      "nome": "Personagem Anime #56",
+      "arquivo": "mp3/anime/anime_0056.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0057",
+      "nome": "Personagem Anime #57",
+      "arquivo": "mp3/anime/anime_0057.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0058",
+      "nome": "Personagem Anime #58",
+      "arquivo": "mp3/anime/anime_0058.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0059",
+      "nome": "Personagem Anime #59",
+      "arquivo": "mp3/anime/anime_0059.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0060",
+      "nome": "Personagem Anime #60",
+      "arquivo": "mp3/anime/anime_0060.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0061",
+      "nome": "Personagem Anime #61",
+      "arquivo": "mp3/anime/anime_0061.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0062",
+      "nome": "Personagem Anime #62",
+      "arquivo": "mp3/anime/anime_0062.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0063",
+      "nome": "Personagem Anime #63",
+      "arquivo": "mp3/anime/anime_0063.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0064",
+      "nome": "Personagem Anime #64",
+      "arquivo": "mp3/anime/anime_0064.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0065",
+      "nome": "Personagem Anime #65",
+      "arquivo": "mp3/anime/anime_0065.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0066",
+      "nome": "Personagem Anime #66",
+      "arquivo": "mp3/anime/anime_0066.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0067",
+      "nome": "Personagem Anime #67",
+      "arquivo": "mp3/anime/anime_0067.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0068",
+      "nome": "Personagem Anime #68",
+      "arquivo": "mp3/anime/anime_0068.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0069",
+      "nome": "Personagem Anime #69",
+      "arquivo": "mp3/anime/anime_0069.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0070",
+      "nome": "Personagem Anime #70",
+      "arquivo": "mp3/anime/anime_0070.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0071",
+      "nome": "Personagem Anime #71",
+      "arquivo": "mp3/anime/anime_0071.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0072",
+      "nome": "Personagem Anime #72",
+      "arquivo": "mp3/anime/anime_0072.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0073",
+      "nome": "Personagem Anime #73",
+      "arquivo": "mp3/anime/anime_0073.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0074",
+      "nome": "Personagem Anime #74",
+      "arquivo": "mp3/anime/anime_0074.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0075",
+      "nome": "Personagem Anime #75",
+      "arquivo": "mp3/anime/anime_0075.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0076",
+      "nome": "Personagem Anime #76",
+      "arquivo": "mp3/anime/anime_0076.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0077",
+      "nome": "Personagem Anime #77",
+      "arquivo": "mp3/anime/anime_0077.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0078",
+      "nome": "Personagem Anime #78",
+      "arquivo": "mp3/anime/anime_0078.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0079",
+      "nome": "Personagem Anime #79",
+      "arquivo": "mp3/anime/anime_0079.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0080",
+      "nome": "Personagem Anime #80",
+      "arquivo": "mp3/anime/anime_0080.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0081",
+      "nome": "Personagem Anime #81",
+      "arquivo": "mp3/anime/anime_0081.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0082",
+      "nome": "Personagem Anime #82",
+      "arquivo": "mp3/anime/anime_0082.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0083",
+      "nome": "Personagem Anime #83",
+      "arquivo": "mp3/anime/anime_0083.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0084",
+      "nome": "Personagem Anime #84",
+      "arquivo": "mp3/anime/anime_0084.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0085",
+      "nome": "Personagem Anime #85",
+      "arquivo": "mp3/anime/anime_0085.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0086",
+      "nome": "Personagem Anime #86",
+      "arquivo": "mp3/anime/anime_0086.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0087",
+      "nome": "Personagem Anime #87",
+      "arquivo": "mp3/anime/anime_0087.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0088",
+      "nome": "Personagem Anime #88",
+      "arquivo": "mp3/anime/anime_0088.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0089",
+      "nome": "Personagem Anime #89",
+      "arquivo": "mp3/anime/anime_0089.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0090",
+      "nome": "Personagem Anime #90",
+      "arquivo": "mp3/anime/anime_0090.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0091",
+      "nome": "Personagem Anime #91",
+      "arquivo": "mp3/anime/anime_0091.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0092",
+      "nome": "Personagem Anime #92",
+      "arquivo": "mp3/anime/anime_0092.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0093",
+      "nome": "Personagem Anime #93",
+      "arquivo": "mp3/anime/anime_0093.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0094",
+      "nome": "Personagem Anime #94",
+      "arquivo": "mp3/anime/anime_0094.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0095",
+      "nome": "Personagem Anime #95",
+      "arquivo": "mp3/anime/anime_0095.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0096",
+      "nome": "Personagem Anime #96",
+      "arquivo": "mp3/anime/anime_0096.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0097",
+      "nome": "Personagem Anime #97",
+      "arquivo": "mp3/anime/anime_0097.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0098",
+      "nome": "Personagem Anime #98",
+      "arquivo": "mp3/anime/anime_0098.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0099",
+      "nome": "Personagem Anime #99",
+      "arquivo": "mp3/anime/anime_0099.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0100",
+      "nome": "Personagem Anime #100",
+      "arquivo": "mp3/anime/anime_0100.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0101",
+      "nome": "Personagem Anime #101",
+      "arquivo": "mp3/anime/anime_0101.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0102",
+      "nome": "Personagem Anime #102",
+      "arquivo": "mp3/anime/anime_0102.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0103",
+      "nome": "Personagem Anime #103",
+      "arquivo": "mp3/anime/anime_0103.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0104",
+      "nome": "Personagem Anime #104",
+      "arquivo": "mp3/anime/anime_0104.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0105",
+      "nome": "Personagem Anime #105",
+      "arquivo": "mp3/anime/anime_0105.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0106",
+      "nome": "Personagem Anime #106",
+      "arquivo": "mp3/anime/anime_0106.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0107",
+      "nome": "Personagem Anime #107",
+      "arquivo": "mp3/anime/anime_0107.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0108",
+      "nome": "Personagem Anime #108",
+      "arquivo": "mp3/anime/anime_0108.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0109",
+      "nome": "Personagem Anime #109",
+      "arquivo": "mp3/anime/anime_0109.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0110",
+      "nome": "Personagem Anime #110",
+      "arquivo": "mp3/anime/anime_0110.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0111",
+      "nome": "Personagem Anime #111",
+      "arquivo": "mp3/anime/anime_0111.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0112",
+      "nome": "Personagem Anime #112",
+      "arquivo": "mp3/anime/anime_0112.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0113",
+      "nome": "Personagem Anime #113",
+      "arquivo": "mp3/anime/anime_0113.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0114",
+      "nome": "Personagem Anime #114",
+      "arquivo": "mp3/anime/anime_0114.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0115",
+      "nome": "Personagem Anime #115",
+      "arquivo": "mp3/anime/anime_0115.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0116",
+      "nome": "Personagem Anime #116",
+      "arquivo": "mp3/anime/anime_0116.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0117",
+      "nome": "Personagem Anime #117",
+      "arquivo": "mp3/anime/anime_0117.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0118",
+      "nome": "Personagem Anime #118",
+      "arquivo": "mp3/anime/anime_0118.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0119",
+      "nome": "Personagem Anime #119",
+      "arquivo": "mp3/anime/anime_0119.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0120",
+      "nome": "Personagem Anime #120",
+      "arquivo": "mp3/anime/anime_0120.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0121",
+      "nome": "Personagem Anime #121",
+      "arquivo": "mp3/anime/anime_0121.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0122",
+      "nome": "Personagem Anime #122",
+      "arquivo": "mp3/anime/anime_0122.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0123",
+      "nome": "Personagem Anime #123",
+      "arquivo": "mp3/anime/anime_0123.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0124",
+      "nome": "Personagem Anime #124",
+      "arquivo": "mp3/anime/anime_0124.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0125",
+      "nome": "Personagem Anime #125",
+      "arquivo": "mp3/anime/anime_0125.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0126",
+      "nome": "Personagem Anime #126",
+      "arquivo": "mp3/anime/anime_0126.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0127",
+      "nome": "Personagem Anime #127",
+      "arquivo": "mp3/anime/anime_0127.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0128",
+      "nome": "Personagem Anime #128",
+      "arquivo": "mp3/anime/anime_0128.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0129",
+      "nome": "Personagem Anime #129",
+      "arquivo": "mp3/anime/anime_0129.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0130",
+      "nome": "Personagem Anime #130",
+      "arquivo": "mp3/anime/anime_0130.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0131",
+      "nome": "Personagem Anime #131",
+      "arquivo": "mp3/anime/anime_0131.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0132",
+      "nome": "Personagem Anime #132",
+      "arquivo": "mp3/anime/anime_0132.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0133",
+      "nome": "Personagem Anime #133",
+      "arquivo": "mp3/anime/anime_0133.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0134",
+      "nome": "Personagem Anime #134",
+      "arquivo": "mp3/anime/anime_0134.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0135",
+      "nome": "Personagem Anime #135",
+      "arquivo": "mp3/anime/anime_0135.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0136",
+      "nome": "Personagem Anime #136",
+      "arquivo": "mp3/anime/anime_0136.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0137",
+      "nome": "Personagem Anime #137",
+      "arquivo": "mp3/anime/anime_0137.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0138",
+      "nome": "Personagem Anime #138",
+      "arquivo": "mp3/anime/anime_0138.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0139",
+      "nome": "Personagem Anime #139",
+      "arquivo": "mp3/anime/anime_0139.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0140",
+      "nome": "Personagem Anime #140",
+      "arquivo": "mp3/anime/anime_0140.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0141",
+      "nome": "Personagem Anime #141",
+      "arquivo": "mp3/anime/anime_0141.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0142",
+      "nome": "Personagem Anime #142",
+      "arquivo": "mp3/anime/anime_0142.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0143",
+      "nome": "Personagem Anime #143",
+      "arquivo": "mp3/anime/anime_0143.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0144",
+      "nome": "Personagem Anime #144",
+      "arquivo": "mp3/anime/anime_0144.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0145",
+      "nome": "Personagem Anime #145",
+      "arquivo": "mp3/anime/anime_0145.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0146",
+      "nome": "Personagem Anime #146",
+      "arquivo": "mp3/anime/anime_0146.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0147",
+      "nome": "Personagem Anime #147",
+      "arquivo": "mp3/anime/anime_0147.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0148",
+      "nome": "Personagem Anime #148",
+      "arquivo": "mp3/anime/anime_0148.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0149",
+      "nome": "Personagem Anime #149",
+      "arquivo": "mp3/anime/anime_0149.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0150",
+      "nome": "Personagem Anime #150",
+      "arquivo": "mp3/anime/anime_0150.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0151",
+      "nome": "Personagem Anime #151",
+      "arquivo": "mp3/anime/anime_0151.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0152",
+      "nome": "Personagem Anime #152",
+      "arquivo": "mp3/anime/anime_0152.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0153",
+      "nome": "Personagem Anime #153",
+      "arquivo": "mp3/anime/anime_0153.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0154",
+      "nome": "Personagem Anime #154",
+      "arquivo": "mp3/anime/anime_0154.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0155",
+      "nome": "Personagem Anime #155",
+      "arquivo": "mp3/anime/anime_0155.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0156",
+      "nome": "Personagem Anime #156",
+      "arquivo": "mp3/anime/anime_0156.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0157",
+      "nome": "Personagem Anime #157",
+      "arquivo": "mp3/anime/anime_0157.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0158",
+      "nome": "Personagem Anime #158",
+      "arquivo": "mp3/anime/anime_0158.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0159",
+      "nome": "Personagem Anime #159",
+      "arquivo": "mp3/anime/anime_0159.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0160",
+      "nome": "Personagem Anime #160",
+      "arquivo": "mp3/anime/anime_0160.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0161",
+      "nome": "Personagem Anime #161",
+      "arquivo": "mp3/anime/anime_0161.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0162",
+      "nome": "Personagem Anime #162",
+      "arquivo": "mp3/anime/anime_0162.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0163",
+      "nome": "Personagem Anime #163",
+      "arquivo": "mp3/anime/anime_0163.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0164",
+      "nome": "Personagem Anime #164",
+      "arquivo": "mp3/anime/anime_0164.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0165",
+      "nome": "Personagem Anime #165",
+      "arquivo": "mp3/anime/anime_0165.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0166",
+      "nome": "Personagem Anime #166",
+      "arquivo": "mp3/anime/anime_0166.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0167",
+      "nome": "Personagem Anime #167",
+      "arquivo": "mp3/anime/anime_0167.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0168",
+      "nome": "Personagem Anime #168",
+      "arquivo": "mp3/anime/anime_0168.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0169",
+      "nome": "Personagem Anime #169",
+      "arquivo": "mp3/anime/anime_0169.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0170",
+      "nome": "Personagem Anime #170",
+      "arquivo": "mp3/anime/anime_0170.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0171",
+      "nome": "Personagem Anime #171",
+      "arquivo": "mp3/anime/anime_0171.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0172",
+      "nome": "Personagem Anime #172",
+      "arquivo": "mp3/anime/anime_0172.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0173",
+      "nome": "Personagem Anime #173",
+      "arquivo": "mp3/anime/anime_0173.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0174",
+      "nome": "Personagem Anime #174",
+      "arquivo": "mp3/anime/anime_0174.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0175",
+      "nome": "Personagem Anime #175",
+      "arquivo": "mp3/anime/anime_0175.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0176",
+      "nome": "Personagem Anime #176",
+      "arquivo": "mp3/anime/anime_0176.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0177",
+      "nome": "Personagem Anime #177",
+      "arquivo": "mp3/anime/anime_0177.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0178",
+      "nome": "Personagem Anime #178",
+      "arquivo": "mp3/anime/anime_0178.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0179",
+      "nome": "Personagem Anime #179",
+      "arquivo": "mp3/anime/anime_0179.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0180",
+      "nome": "Personagem Anime #180",
+      "arquivo": "mp3/anime/anime_0180.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0181",
+      "nome": "Personagem Anime #181",
+      "arquivo": "mp3/anime/anime_0181.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0182",
+      "nome": "Personagem Anime #182",
+      "arquivo": "mp3/anime/anime_0182.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0183",
+      "nome": "Personagem Anime #183",
+      "arquivo": "mp3/anime/anime_0183.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0184",
+      "nome": "Personagem Anime #184",
+      "arquivo": "mp3/anime/anime_0184.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0185",
+      "nome": "Personagem Anime #185",
+      "arquivo": "mp3/anime/anime_0185.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0186",
+      "nome": "Personagem Anime #186",
+      "arquivo": "mp3/anime/anime_0186.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0187",
+      "nome": "Personagem Anime #187",
+      "arquivo": "mp3/anime/anime_0187.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0188",
+      "nome": "Personagem Anime #188",
+      "arquivo": "mp3/anime/anime_0188.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0189",
+      "nome": "Personagem Anime #189",
+      "arquivo": "mp3/anime/anime_0189.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0190",
+      "nome": "Personagem Anime #190",
+      "arquivo": "mp3/anime/anime_0190.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0191",
+      "nome": "Personagem Anime #191",
+      "arquivo": "mp3/anime/anime_0191.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0192",
+      "nome": "Personagem Anime #192",
+      "arquivo": "mp3/anime/anime_0192.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0193",
+      "nome": "Personagem Anime #193",
+      "arquivo": "mp3/anime/anime_0193.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0194",
+      "nome": "Personagem Anime #194",
+      "arquivo": "mp3/anime/anime_0194.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0195",
+      "nome": "Personagem Anime #195",
+      "arquivo": "mp3/anime/anime_0195.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0196",
+      "nome": "Personagem Anime #196",
+      "arquivo": "mp3/anime/anime_0196.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0197",
+      "nome": "Personagem Anime #197",
+      "arquivo": "mp3/anime/anime_0197.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0198",
+      "nome": "Personagem Anime #198",
+      "arquivo": "mp3/anime/anime_0198.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0199",
+      "nome": "Personagem Anime #199",
+      "arquivo": "mp3/anime/anime_0199.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0200",
+      "nome": "Personagem Anime #200",
+      "arquivo": "mp3/anime/anime_0200.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0201",
+      "nome": "Personagem Anime #201",
+      "arquivo": "mp3/anime/anime_0201.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0202",
+      "nome": "Personagem Anime #202",
+      "arquivo": "mp3/anime/anime_0202.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0203",
+      "nome": "Personagem Anime #203",
+      "arquivo": "mp3/anime/anime_0203.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0204",
+      "nome": "Personagem Anime #204",
+      "arquivo": "mp3/anime/anime_0204.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0205",
+      "nome": "Personagem Anime #205",
+      "arquivo": "mp3/anime/anime_0205.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0206",
+      "nome": "Personagem Anime #206",
+      "arquivo": "mp3/anime/anime_0206.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0207",
+      "nome": "Personagem Anime #207",
+      "arquivo": "mp3/anime/anime_0207.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0208",
+      "nome": "Personagem Anime #208",
+      "arquivo": "mp3/anime/anime_0208.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0209",
+      "nome": "Personagem Anime #209",
+      "arquivo": "mp3/anime/anime_0209.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0210",
+      "nome": "Personagem Anime #210",
+      "arquivo": "mp3/anime/anime_0210.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0211",
+      "nome": "Personagem Anime #211",
+      "arquivo": "mp3/anime/anime_0211.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0212",
+      "nome": "Personagem Anime #212",
+      "arquivo": "mp3/anime/anime_0212.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0213",
+      "nome": "Personagem Anime #213",
+      "arquivo": "mp3/anime/anime_0213.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0214",
+      "nome": "Personagem Anime #214",
+      "arquivo": "mp3/anime/anime_0214.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0215",
+      "nome": "Personagem Anime #215",
+      "arquivo": "mp3/anime/anime_0215.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0216",
+      "nome": "Personagem Anime #216",
+      "arquivo": "mp3/anime/anime_0216.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0217",
+      "nome": "Personagem Anime #217",
+      "arquivo": "mp3/anime/anime_0217.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0218",
+      "nome": "Personagem Anime #218",
+      "arquivo": "mp3/anime/anime_0218.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0219",
+      "nome": "Personagem Anime #219",
+      "arquivo": "mp3/anime/anime_0219.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0220",
+      "nome": "Personagem Anime #220",
+      "arquivo": "mp3/anime/anime_0220.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0221",
+      "nome": "Personagem Anime #221",
+      "arquivo": "mp3/anime/anime_0221.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0222",
+      "nome": "Personagem Anime #222",
+      "arquivo": "mp3/anime/anime_0222.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0223",
+      "nome": "Personagem Anime #223",
+      "arquivo": "mp3/anime/anime_0223.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0224",
+      "nome": "Personagem Anime #224",
+      "arquivo": "mp3/anime/anime_0224.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0225",
+      "nome": "Personagem Anime #225",
+      "arquivo": "mp3/anime/anime_0225.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0226",
+      "nome": "Personagem Anime #226",
+      "arquivo": "mp3/anime/anime_0226.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0227",
+      "nome": "Personagem Anime #227",
+      "arquivo": "mp3/anime/anime_0227.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0228",
+      "nome": "Personagem Anime #228",
+      "arquivo": "mp3/anime/anime_0228.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0229",
+      "nome": "Personagem Anime #229",
+      "arquivo": "mp3/anime/anime_0229.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0230",
+      "nome": "Personagem Anime #230",
+      "arquivo": "mp3/anime/anime_0230.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0231",
+      "nome": "Personagem Anime #231",
+      "arquivo": "mp3/anime/anime_0231.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0232",
+      "nome": "Personagem Anime #232",
+      "arquivo": "mp3/anime/anime_0232.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0233",
+      "nome": "Personagem Anime #233",
+      "arquivo": "mp3/anime/anime_0233.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0234",
+      "nome": "Personagem Anime #234",
+      "arquivo": "mp3/anime/anime_0234.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0235",
+      "nome": "Personagem Anime #235",
+      "arquivo": "mp3/anime/anime_0235.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0236",
+      "nome": "Personagem Anime #236",
+      "arquivo": "mp3/anime/anime_0236.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0237",
+      "nome": "Personagem Anime #237",
+      "arquivo": "mp3/anime/anime_0237.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0238",
+      "nome": "Personagem Anime #238",
+      "arquivo": "mp3/anime/anime_0238.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0239",
+      "nome": "Personagem Anime #239",
+      "arquivo": "mp3/anime/anime_0239.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0240",
+      "nome": "Personagem Anime #240",
+      "arquivo": "mp3/anime/anime_0240.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0241",
+      "nome": "Personagem Anime #241",
+      "arquivo": "mp3/anime/anime_0241.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0242",
+      "nome": "Personagem Anime #242",
+      "arquivo": "mp3/anime/anime_0242.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0243",
+      "nome": "Personagem Anime #243",
+      "arquivo": "mp3/anime/anime_0243.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0244",
+      "nome": "Personagem Anime #244",
+      "arquivo": "mp3/anime/anime_0244.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0245",
+      "nome": "Personagem Anime #245",
+      "arquivo": "mp3/anime/anime_0245.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0246",
+      "nome": "Personagem Anime #246",
+      "arquivo": "mp3/anime/anime_0246.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0247",
+      "nome": "Personagem Anime #247",
+      "arquivo": "mp3/anime/anime_0247.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0248",
+      "nome": "Personagem Anime #248",
+      "arquivo": "mp3/anime/anime_0248.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0249",
+      "nome": "Personagem Anime #249",
+      "arquivo": "mp3/anime/anime_0249.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    },
+    {
+      "id": "anime_0250",
+      "nome": "Personagem Anime #250",
+      "arquivo": "mp3/anime/anime_0250.mp3",
+      "fonte": "japanese-asr/ja_asr.jsut_basic5000"
+    }
+  ],
   "jogos": [],
   "realista": [],
   "viloes": [],
