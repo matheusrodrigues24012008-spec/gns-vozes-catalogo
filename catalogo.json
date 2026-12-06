@@ -11077,6 +11077,330 @@
       "nome": "1088",
       "arquivo": "mp3/jogos/jogos_0646.mp3",
       "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0647",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0647.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0648",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0648.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0649",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0649.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0650",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0650.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0651",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0651.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0652",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0652.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0653",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0653.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0654",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0654.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0655",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0655.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0656",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0656.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0657",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0657.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0658",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0658.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0659",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0659.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0660",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0660.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0661",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0661.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0662",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0662.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0663",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0663.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0664",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0664.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0665",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0665.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0666",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0666.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0667",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0667.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0668",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0668.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0669",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0669.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0670",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0670.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0671",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0671.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0672",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0672.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0673",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0673.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0674",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0674.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0675",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0675.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0676",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0676.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0677",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0677.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0678",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0678.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0679",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0679.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0680",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0680.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0681",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0681.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0682",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0682.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0683",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0683.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0684",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0684.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0685",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0685.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0686",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0686.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0687",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0687.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0688",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0688.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0689",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0689.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0690",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0690.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0691",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0691.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0692",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0692.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0693",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0693.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0694",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0694.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0695",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0695.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0696",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0696.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0697",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0697.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0698",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0698.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0699",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0699.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
+    },
+    {
+      "id": "jogos_0700",
+      "nome": "1088",
+      "arquivo": "mp3/jogos/jogos_0700.mp3",
+      "fonte": "openslr/librispeech_asr:train.100"
     }
   ],
   "realista": [],
