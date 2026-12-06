@@ -3,5 +3,256 @@
   "jogos": [],
   "realista": [],
   "viloes": [],
-  "npcs": []
+  "npcs": [
+    {
+      "id": "npcs_0001",
+      "nome": "Narrador Épico",
+      "arquivo": "mp3/npcs/npcs_0001.mp3"
+    },
+    {
+      "id": "npcs_0003",
+      "nome": "Narradora Mística",
+      "arquivo": "mp3/npcs/npcs_0003.mp3"
+    },
+    {
+      "id": "npcs_0004",
+      "nome": "Taverneiro Risonho",
+      "arquivo": "mp3/npcs/npcs_0004.mp3"
+    },
+    {
+      "id": "npcs_0005",
+      "nome": "Taverneira Acolhedora",
+      "arquivo": "mp3/npcs/npcs_0005.mp3"
+    },
+    {
+      "id": "npcs_0014",
+      "nome": "Mensageiro Apressado",
+      "arquivo": "mp3/npcs/npcs_0014.mp3"
+    },
+    {
+      "id": "npcs_0021",
+      "nome": "Narrador Épico #2",
+      "arquivo": "mp3/npcs/npcs_0021.mp3"
+    },
+    {
+      "id": "npcs_0023",
+      "nome": "Narradora Mística #2",
+      "arquivo": "mp3/npcs/npcs_0023.mp3"
+    },
+    {
+      "id": "npcs_0024",
+      "nome": "Taverneiro Risonho #2",
+      "arquivo": "mp3/npcs/npcs_0024.mp3"
+    },
+    {
+      "id": "npcs_0025",
+      "nome": "Taverneira Acolhedora #2",
+      "arquivo": "mp3/npcs/npcs_0025.mp3"
+    },
+    {
+      "id": "npcs_0034",
+      "nome": "Mensageiro Apressado #2",
+      "arquivo": "mp3/npcs/npcs_0034.mp3"
+    },
+    {
+      "id": "npcs_0041",
+      "nome": "Narrador Épico #3",
+      "arquivo": "mp3/npcs/npcs_0041.mp3"
+    },
+    {
+      "id": "npcs_0043",
+      "nome": "Narradora Mística #3",
+      "arquivo": "mp3/npcs/npcs_0043.mp3"
+    },
+    {
+      "id": "npcs_0044",
+      "nome": "Taverneiro Risonho #3",
+      "arquivo": "mp3/npcs/npcs_0044.mp3"
+    },
+    {
+      "id": "npcs_0045",
+      "nome": "Taverneira Acolhedora #3",
+      "arquivo": "mp3/npcs/npcs_0045.mp3"
+    },
+    {
+      "id": "npcs_0054",
+      "nome": "Mensageiro Apressado #3",
+      "arquivo": "mp3/npcs/npcs_0054.mp3"
+    },
+    {
+      "id": "npcs_0061",
+      "nome": "Narrador Épico #4",
+      "arquivo": "mp3/npcs/npcs_0061.mp3"
+    },
+    {
+      "id": "npcs_0063",
+      "nome": "Narradora Mística #4",
+      "arquivo": "mp3/npcs/npcs_0063.mp3"
+    },
+    {
+      "id": "npcs_0064",
+      "nome": "Taverneiro Risonho #4",
+      "arquivo": "mp3/npcs/npcs_0064.mp3"
+    },
+    {
+      "id": "npcs_0065",
+      "nome": "Taverneira Acolhedora #4",
+      "arquivo": "mp3/npcs/npcs_0065.mp3"
+    },
+    {
+      "id": "npcs_0074",
+      "nome": "Mensageiro Apressado #4",
+      "arquivo": "mp3/npcs/npcs_0074.mp3"
+    },
+    {
+      "id": "npcs_0081",
+      "nome": "Narrador Épico #5",
+      "arquivo": "mp3/npcs/npcs_0081.mp3"
+    },
+    {
+      "id": "npcs_0083",
+      "nome": "Narradora Mística #5",
+      "arquivo": "mp3/npcs/npcs_0083.mp3"
+    },
+    {
+      "id": "npcs_0084",
+      "nome": "Taverneiro Risonho #5",
+      "arquivo": "mp3/npcs/npcs_0084.mp3"
+    },
+    {
+      "id": "npcs_0085",
+      "nome": "Taverneira Acolhedora #5",
+      "arquivo": "mp3/npcs/npcs_0085.mp3"
+    },
+    {
+      "id": "npcs_0094",
+      "nome": "Mensageiro Apressado #5",
+      "arquivo": "mp3/npcs/npcs_0094.mp3"
+    },
+    {
+      "id": "npcs_0101",
+      "nome": "Narrador Épico #6",
+      "arquivo": "mp3/npcs/npcs_0101.mp3"
+    },
+    {
+      "id": "npcs_0103",
+      "nome": "Narradora Mística #6",
+      "arquivo": "mp3/npcs/npcs_0103.mp3"
+    },
+    {
+      "id": "npcs_0104",
+      "nome": "Taverneiro Risonho #6",
+      "arquivo": "mp3/npcs/npcs_0104.mp3"
+    },
+    {
+      "id": "npcs_0105",
+      "nome": "Taverneira Acolhedora #6",
+      "arquivo": "mp3/npcs/npcs_0105.mp3"
+    },
+    {
+      "id": "npcs_0114",
+      "nome": "Mensageiro Apressado #6",
+      "arquivo": "mp3/npcs/npcs_0114.mp3"
+    },
+    {
+      "id": "npcs_0121",
+      "nome": "Narrador Épico #7",
+      "arquivo": "mp3/npcs/npcs_0121.mp3"
+    },
+    {
+      "id": "npcs_0123",
+      "nome": "Narradora Mística #7",
+      "arquivo": "mp3/npcs/npcs_0123.mp3"
+    },
+    {
+      "id": "npcs_0124",
+      "nome": "Taverneiro Risonho #7",
+      "arquivo": "mp3/npcs/npcs_0124.mp3"
+    },
+    {
+      "id": "npcs_0125",
+      "nome": "Taverneira Acolhedora #7",
+      "arquivo": "mp3/npcs/npcs_0125.mp3"
+    },
+    {
+      "id": "npcs_0134",
+      "nome": "Mensageiro Apressado #7",
+      "arquivo": "mp3/npcs/npcs_0134.mp3"
+    },
+    {
+      "id": "npcs_0141",
+      "nome": "Narrador Épico #8",
+      "arquivo": "mp3/npcs/npcs_0141.mp3"
+    },
+    {
+      "id": "npcs_0143",
+      "nome": "Narradora Mística #8",
+      "arquivo": "mp3/npcs/npcs_0143.mp3"
+    },
+    {
+      "id": "npcs_0144",
+      "nome": "Taverneiro Risonho #8",
+      "arquivo": "mp3/npcs/npcs_0144.mp3"
+    },
+    {
+      "id": "npcs_0145",
+      "nome": "Taverneira Acolhedora #8",
+      "arquivo": "mp3/npcs/npcs_0145.mp3"
+    },
+    {
+      "id": "npcs_0154",
+      "nome": "Mensageiro Apressado #8",
+      "arquivo": "mp3/npcs/npcs_0154.mp3"
+    },
+    {
+      "id": "npcs_0161",
+      "nome": "Narrador Épico #9",
+      "arquivo": "mp3/npcs/npcs_0161.mp3"
+    },
+    {
+      "id": "npcs_0163",
+      "nome": "Narradora Mística #9",
+      "arquivo": "mp3/npcs/npcs_0163.mp3"
+    },
+    {
+      "id": "npcs_0164",
+      "nome": "Taverneiro Risonho #9",
+      "arquivo": "mp3/npcs/npcs_0164.mp3"
+    },
+    {
+      "id": "npcs_0165",
+      "nome": "Taverneira Acolhedora #9",
+      "arquivo": "mp3/npcs/npcs_0165.mp3"
+    },
+    {
+      "id": "npcs_0174",
+      "nome": "Mensageiro Apressado #9",
+      "arquivo": "mp3/npcs/npcs_0174.mp3"
+    },
+    {
+      "id": "npcs_0181",
+      "nome": "Narrador Épico #10",
+      "arquivo": "mp3/npcs/npcs_0181.mp3"
+    },
+    {
+      "id": "npcs_0183",
+      "nome": "Narradora Mística #10",
+      "arquivo": "mp3/npcs/npcs_0183.mp3"
+    },
+    {
+      "id": "npcs_0184",
+      "nome": "Taverneiro Risonho #10",
+      "arquivo": "mp3/npcs/npcs_0184.mp3"
+    },
+    {
+      "id": "npcs_0185",
+      "nome": "Taverneira Acolhedora #10",
+      "arquivo": "mp3/npcs/npcs_0185.mp3"
+    },
+    {
+      "id": "npcs_0194",
+      "nome": "Mensageiro Apressado #10",
+      "arquivo": "mp3/npcs/npcs_0194.mp3"
+    }
+  ]
 }
