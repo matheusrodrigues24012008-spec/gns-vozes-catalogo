@@ -13,7 +13,14 @@
       "fonte": "Nekochu/RVC2-zero-two_darling-in-the-franxx"
     }
   ],
-  "jogos": [],
+  "jogos": [
+    {
+      "id": "jogos_0001",
+      "nome": "Mario Yoshi",
+      "arquivo": "mp3/jogos/jogos_0001.mp3",
+      "fonte": "PhoenixStormJr/Mario-Yoshi-RVC"
+    }
+  ],
   "realista": [],
   "viloes": [],
   "npcs": []
