@@ -5,7 +5,7 @@
   "realista",
   "viloes"
  ],
- "total": 1420,
+ "total": 1670,
  "vozes": [
   {
    "id": "anime_001",
@@ -4206,6 +4206,1196 @@
    "categoria": "anime",
    "arquivo": "mp3/anime/anime_600.mp3",
    "fonte": "edge:Microsoft Server Speech Text to Speech Voice (pt-BR, FranciscaNeural) +10Hz +10%"
+  },
+  {
+   "id": "anime_601",
+   "nome": "Herói Shonen 601",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_601.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_602",
+   "nome": "Guerreira Mística 602",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_602.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_603",
+   "nome": "Idol Estelar 603",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_603.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_604",
+   "nome": "Ninja Veloz 604",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_604.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_605",
+   "nome": "Maga Arcana 605",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_605.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_606",
+   "nome": "Piloto Mecha 606",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_606.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_607",
+   "nome": "Espadachim 607",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_607.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_608",
+   "nome": "Guardiã Kawaii 608",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_608.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_609",
+   "nome": "Herói Shonen 609",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_609.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_610",
+   "nome": "Guerreira Mística 610",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_610.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_611",
+   "nome": "Idol Estelar 611",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_611.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_612",
+   "nome": "Ninja Veloz 612",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_612.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_613",
+   "nome": "Maga Arcana 613",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_613.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_614",
+   "nome": "Piloto Mecha 614",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_614.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_615",
+   "nome": "Espadachim 615",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_615.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_616",
+   "nome": "Guardiã Kawaii 616",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_616.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_617",
+   "nome": "Herói Shonen 617",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_617.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_618",
+   "nome": "Guerreira Mística 618",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_618.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_619",
+   "nome": "Idol Estelar 619",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_619.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_620",
+   "nome": "Ninja Veloz 620",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_620.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_621",
+   "nome": "Maga Arcana 621",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_621.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_622",
+   "nome": "Piloto Mecha 622",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_622.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_623",
+   "nome": "Espadachim 623",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_623.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_624",
+   "nome": "Guardiã Kawaii 624",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_624.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_625",
+   "nome": "Herói Shonen 625",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_625.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_626",
+   "nome": "Guerreira Mística 626",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_626.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_627",
+   "nome": "Idol Estelar 627",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_627.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_628",
+   "nome": "Ninja Veloz 628",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_628.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_629",
+   "nome": "Maga Arcana 629",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_629.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_630",
+   "nome": "Piloto Mecha 630",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_630.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_631",
+   "nome": "Espadachim 631",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_631.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_632",
+   "nome": "Guardiã Kawaii 632",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_632.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_633",
+   "nome": "Herói Shonen 633",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_633.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_634",
+   "nome": "Guerreira Mística 634",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_634.mp3",
+   "fonte": "kokoro:jf_alpha"
+  },
+  {
+   "id": "anime_635",
+   "nome": "Idol Estelar 635",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_635.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_636",
+   "nome": "Ninja Veloz 636",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_636.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_637",
+   "nome": "Maga Arcana 637",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_637.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_638",
+   "nome": "Piloto Mecha 638",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_638.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_639",
+   "nome": "Espadachim 639",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_639.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_640",
+   "nome": "Guardiã Kawaii 640",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_640.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_641",
+   "nome": "Herói Shonen 641",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_641.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_642",
+   "nome": "Guerreira Mística 642",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_642.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_643",
+   "nome": "Idol Estelar 643",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_643.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_644",
+   "nome": "Ninja Veloz 644",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_644.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_645",
+   "nome": "Maga Arcana 645",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_645.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_646",
+   "nome": "Piloto Mecha 646",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_646.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_647",
+   "nome": "Espadachim 647",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_647.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_648",
+   "nome": "Guardiã Kawaii 648",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_648.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_649",
+   "nome": "Herói Shonen 649",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_649.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_650",
+   "nome": "Guerreira Mística 650",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_650.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_651",
+   "nome": "Idol Estelar 651",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_651.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_652",
+   "nome": "Ninja Veloz 652",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_652.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_653",
+   "nome": "Maga Arcana 653",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_653.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_654",
+   "nome": "Piloto Mecha 654",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_654.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_655",
+   "nome": "Espadachim 655",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_655.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_656",
+   "nome": "Guardiã Kawaii 656",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_656.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_657",
+   "nome": "Herói Shonen 657",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_657.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_658",
+   "nome": "Guerreira Mística 658",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_658.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_659",
+   "nome": "Idol Estelar 659",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_659.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_660",
+   "nome": "Ninja Veloz 660",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_660.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_661",
+   "nome": "Maga Arcana 661",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_661.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_662",
+   "nome": "Piloto Mecha 662",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_662.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_663",
+   "nome": "Espadachim 663",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_663.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_664",
+   "nome": "Guardiã Kawaii 664",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_664.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_665",
+   "nome": "Herói Shonen 665",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_665.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_666",
+   "nome": "Guerreira Mística 666",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_666.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_667",
+   "nome": "Idol Estelar 667",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_667.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_668",
+   "nome": "Ninja Veloz 668",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_668.mp3",
+   "fonte": "kokoro:jf_gongitsune"
+  },
+  {
+   "id": "anime_669",
+   "nome": "Maga Arcana 669",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_669.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_670",
+   "nome": "Piloto Mecha 670",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_670.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_671",
+   "nome": "Espadachim 671",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_671.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_672",
+   "nome": "Guardiã Kawaii 672",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_672.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_673",
+   "nome": "Herói Shonen 673",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_673.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_674",
+   "nome": "Guerreira Mística 674",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_674.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_675",
+   "nome": "Idol Estelar 675",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_675.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_676",
+   "nome": "Ninja Veloz 676",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_676.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_677",
+   "nome": "Maga Arcana 677",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_677.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_678",
+   "nome": "Piloto Mecha 678",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_678.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_679",
+   "nome": "Espadachim 679",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_679.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_680",
+   "nome": "Guardiã Kawaii 680",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_680.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_681",
+   "nome": "Herói Shonen 681",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_681.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_682",
+   "nome": "Guerreira Mística 682",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_682.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_683",
+   "nome": "Idol Estelar 683",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_683.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_684",
+   "nome": "Ninja Veloz 684",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_684.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_685",
+   "nome": "Maga Arcana 685",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_685.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_686",
+   "nome": "Piloto Mecha 686",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_686.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_687",
+   "nome": "Espadachim 687",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_687.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_688",
+   "nome": "Guardiã Kawaii 688",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_688.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_689",
+   "nome": "Herói Shonen 689",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_689.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_690",
+   "nome": "Guerreira Mística 690",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_690.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_691",
+   "nome": "Idol Estelar 691",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_691.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_692",
+   "nome": "Ninja Veloz 692",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_692.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_693",
+   "nome": "Maga Arcana 693",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_693.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_694",
+   "nome": "Piloto Mecha 694",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_694.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_695",
+   "nome": "Espadachim 695",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_695.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_696",
+   "nome": "Guardiã Kawaii 696",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_696.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_697",
+   "nome": "Herói Shonen 697",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_697.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_698",
+   "nome": "Guerreira Mística 698",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_698.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_699",
+   "nome": "Idol Estelar 699",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_699.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_700",
+   "nome": "Ninja Veloz 700",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_700.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_701",
+   "nome": "Maga Arcana 701",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_701.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_702",
+   "nome": "Piloto Mecha 702",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_702.mp3",
+   "fonte": "kokoro:jf_nezumi"
+  },
+  {
+   "id": "anime_703",
+   "nome": "Espadachim 703",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_703.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_704",
+   "nome": "Guardiã Kawaii 704",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_704.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_705",
+   "nome": "Herói Shonen 705",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_705.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_706",
+   "nome": "Guerreira Mística 706",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_706.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_707",
+   "nome": "Idol Estelar 707",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_707.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_708",
+   "nome": "Ninja Veloz 708",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_708.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_709",
+   "nome": "Maga Arcana 709",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_709.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_710",
+   "nome": "Piloto Mecha 710",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_710.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_711",
+   "nome": "Espadachim 711",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_711.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_712",
+   "nome": "Guardiã Kawaii 712",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_712.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_713",
+   "nome": "Herói Shonen 713",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_713.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_714",
+   "nome": "Guerreira Mística 714",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_714.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_715",
+   "nome": "Idol Estelar 715",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_715.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_716",
+   "nome": "Ninja Veloz 716",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_716.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_717",
+   "nome": "Maga Arcana 717",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_717.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_718",
+   "nome": "Piloto Mecha 718",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_718.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_719",
+   "nome": "Espadachim 719",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_719.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_720",
+   "nome": "Guardiã Kawaii 720",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_720.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_721",
+   "nome": "Herói Shonen 721",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_721.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_722",
+   "nome": "Guerreira Mística 722",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_722.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_723",
+   "nome": "Idol Estelar 723",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_723.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_724",
+   "nome": "Ninja Veloz 724",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_724.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_725",
+   "nome": "Maga Arcana 725",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_725.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_726",
+   "nome": "Piloto Mecha 726",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_726.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_727",
+   "nome": "Espadachim 727",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_727.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_728",
+   "nome": "Guardiã Kawaii 728",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_728.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_729",
+   "nome": "Herói Shonen 729",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_729.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_730",
+   "nome": "Guerreira Mística 730",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_730.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_731",
+   "nome": "Idol Estelar 731",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_731.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_732",
+   "nome": "Ninja Veloz 732",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_732.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_733",
+   "nome": "Maga Arcana 733",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_733.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_734",
+   "nome": "Piloto Mecha 734",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_734.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_735",
+   "nome": "Espadachim 735",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_735.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_736",
+   "nome": "Guardiã Kawaii 736",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_736.mp3",
+   "fonte": "kokoro:jf_tebukuro"
+  },
+  {
+   "id": "anime_737",
+   "nome": "Herói Shonen 737",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_737.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_738",
+   "nome": "Guerreira Mística 738",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_738.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_739",
+   "nome": "Idol Estelar 739",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_739.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_740",
+   "nome": "Ninja Veloz 740",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_740.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_741",
+   "nome": "Maga Arcana 741",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_741.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_742",
+   "nome": "Piloto Mecha 742",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_742.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_743",
+   "nome": "Espadachim 743",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_743.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_744",
+   "nome": "Guardiã Kawaii 744",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_744.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_745",
+   "nome": "Herói Shonen 745",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_745.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_746",
+   "nome": "Guerreira Mística 746",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_746.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_747",
+   "nome": "Idol Estelar 747",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_747.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_748",
+   "nome": "Ninja Veloz 748",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_748.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_749",
+   "nome": "Maga Arcana 749",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_749.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_750",
+   "nome": "Piloto Mecha 750",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_750.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_751",
+   "nome": "Espadachim 751",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_751.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_752",
+   "nome": "Guardiã Kawaii 752",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_752.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_753",
+   "nome": "Herói Shonen 753",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_753.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_754",
+   "nome": "Guerreira Mística 754",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_754.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_755",
+   "nome": "Idol Estelar 755",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_755.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_756",
+   "nome": "Ninja Veloz 756",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_756.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_757",
+   "nome": "Maga Arcana 757",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_757.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_758",
+   "nome": "Piloto Mecha 758",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_758.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_759",
+   "nome": "Espadachim 759",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_759.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_760",
+   "nome": "Guardiã Kawaii 760",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_760.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_761",
+   "nome": "Herói Shonen 761",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_761.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_762",
+   "nome": "Guerreira Mística 762",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_762.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_763",
+   "nome": "Idol Estelar 763",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_763.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_764",
+   "nome": "Ninja Veloz 764",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_764.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_765",
+   "nome": "Maga Arcana 765",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_765.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_766",
+   "nome": "Piloto Mecha 766",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_766.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_767",
+   "nome": "Espadachim 767",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_767.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_768",
+   "nome": "Guardiã Kawaii 768",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_768.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_769",
+   "nome": "Herói Shonen 769",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_769.mp3",
+   "fonte": "kokoro:jm_kumo"
+  },
+  {
+   "id": "anime_770",
+   "nome": "Guerreira Mística 770",
+   "categoria": "anime",
+   "arquivo": "mp3/anime/anime_770.mp3",
+   "fonte": "kokoro:jm_kumo"
   },
   {
    "id": "jogos_001",
@@ -9946,6 +11136,566 @@
    "categoria": "viloes",
    "arquivo": "mp3/viloes/viloes_220.mp3",
    "fonte": "edge:Microsoft Server Speech Text to Speech Voice (en-US, GuyNeural) -10Hz"
+  },
+  {
+   "id": "viloes_221",
+   "nome": "Tirano 221",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_221.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_222",
+   "nome": "Espectro 222",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_222.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_223",
+   "nome": "Cientista Louco 223",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_223.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_224",
+   "nome": "Rainha Má 224",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_224.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_225",
+   "nome": "Lorde Sombrio 225",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_225.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_226",
+   "nome": "Bruxa 226",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_226.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_227",
+   "nome": "Ciborgue 227",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_227.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_228",
+   "nome": "Demônio 228",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_228.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_229",
+   "nome": "Tirano 229",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_229.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_230",
+   "nome": "Espectro 230",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_230.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_231",
+   "nome": "Cientista Louco 231",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_231.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_232",
+   "nome": "Rainha Má 232",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_232.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_233",
+   "nome": "Lorde Sombrio 233",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_233.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_234",
+   "nome": "Bruxa 234",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_234.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_235",
+   "nome": "Ciborgue 235",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_235.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_236",
+   "nome": "Demônio 236",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_236.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_237",
+   "nome": "Tirano 237",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_237.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_238",
+   "nome": "Espectro 238",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_238.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_239",
+   "nome": "Cientista Louco 239",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_239.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_240",
+   "nome": "Rainha Má 240",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_240.mp3",
+   "fonte": "kokoro:af_heart"
+  },
+  {
+   "id": "viloes_241",
+   "nome": "Lorde Sombrio 241",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_241.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_242",
+   "nome": "Bruxa 242",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_242.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_243",
+   "nome": "Ciborgue 243",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_243.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_244",
+   "nome": "Demônio 244",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_244.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_245",
+   "nome": "Tirano 245",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_245.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_246",
+   "nome": "Espectro 246",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_246.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_247",
+   "nome": "Cientista Louco 247",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_247.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_248",
+   "nome": "Rainha Má 248",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_248.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_249",
+   "nome": "Lorde Sombrio 249",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_249.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_250",
+   "nome": "Bruxa 250",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_250.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_251",
+   "nome": "Ciborgue 251",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_251.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_252",
+   "nome": "Demônio 252",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_252.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_253",
+   "nome": "Tirano 253",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_253.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_254",
+   "nome": "Espectro 254",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_254.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_255",
+   "nome": "Cientista Louco 255",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_255.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_256",
+   "nome": "Rainha Má 256",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_256.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_257",
+   "nome": "Lorde Sombrio 257",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_257.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_258",
+   "nome": "Bruxa 258",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_258.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_259",
+   "nome": "Ciborgue 259",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_259.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_260",
+   "nome": "Demônio 260",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_260.mp3",
+   "fonte": "kokoro:am_adam"
+  },
+  {
+   "id": "viloes_261",
+   "nome": "Tirano 261",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_261.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_262",
+   "nome": "Espectro 262",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_262.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_263",
+   "nome": "Cientista Louco 263",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_263.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_264",
+   "nome": "Rainha Má 264",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_264.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_265",
+   "nome": "Lorde Sombrio 265",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_265.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_266",
+   "nome": "Bruxa 266",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_266.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_267",
+   "nome": "Ciborgue 267",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_267.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_268",
+   "nome": "Demônio 268",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_268.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_269",
+   "nome": "Tirano 269",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_269.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_270",
+   "nome": "Espectro 270",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_270.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_271",
+   "nome": "Cientista Louco 271",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_271.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_272",
+   "nome": "Rainha Má 272",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_272.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_273",
+   "nome": "Lorde Sombrio 273",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_273.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_274",
+   "nome": "Bruxa 274",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_274.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_275",
+   "nome": "Ciborgue 275",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_275.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_276",
+   "nome": "Demônio 276",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_276.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_277",
+   "nome": "Tirano 277",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_277.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_278",
+   "nome": "Espectro 278",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_278.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_279",
+   "nome": "Cientista Louco 279",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_279.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_280",
+   "nome": "Rainha Má 280",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_280.mp3",
+   "fonte": "kokoro:am_michael"
+  },
+  {
+   "id": "viloes_281",
+   "nome": "Lorde Sombrio 281",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_281.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_282",
+   "nome": "Bruxa 282",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_282.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_283",
+   "nome": "Ciborgue 283",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_283.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_284",
+   "nome": "Demônio 284",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_284.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_285",
+   "nome": "Tirano 285",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_285.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_286",
+   "nome": "Espectro 286",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_286.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_287",
+   "nome": "Cientista Louco 287",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_287.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_288",
+   "nome": "Rainha Má 288",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_288.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_289",
+   "nome": "Lorde Sombrio 289",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_289.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_290",
+   "nome": "Bruxa 290",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_290.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_291",
+   "nome": "Ciborgue 291",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_291.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_292",
+   "nome": "Demônio 292",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_292.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_293",
+   "nome": "Tirano 293",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_293.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_294",
+   "nome": "Espectro 294",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_294.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_295",
+   "nome": "Cientista Louco 295",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_295.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_296",
+   "nome": "Rainha Má 296",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_296.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_297",
+   "nome": "Lorde Sombrio 297",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_297.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_298",
+   "nome": "Bruxa 298",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_298.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_299",
+   "nome": "Ciborgue 299",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_299.mp3",
+   "fonte": "kokoro:af_bella"
+  },
+  {
+   "id": "viloes_300",
+   "nome": "Demônio 300",
+   "categoria": "viloes",
+   "arquivo": "mp3/viloes/viloes_300.mp3",
+   "fonte": "kokoro:af_bella"
   }
  ]
 }
