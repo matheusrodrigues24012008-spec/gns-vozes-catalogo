@@ -3,5 +3,1006 @@
   "jogos": [],
   "realista": [],
   "viloes": [],
-  "npcs": []
+  "npcs": [
+    {
+      "id": "npcs_0001",
+      "nome": "Narrador Épico",
+      "arquivo": "mp3/npcs/npcs_0001.mp3"
+    },
+    {
+      "id": "npcs_0002",
+      "nome": "Narrador Sombrio",
+      "arquivo": "mp3/npcs/npcs_0002.mp3"
+    },
+    {
+      "id": "npcs_0003",
+      "nome": "Taverneiro",
+      "arquivo": "mp3/npcs/npcs_0003.mp3"
+    },
+    {
+      "id": "npcs_0004",
+      "nome": "Guarda da Cidade",
+      "arquivo": "mp3/npcs/npcs_0004.mp3"
+    },
+    {
+      "id": "npcs_0005",
+      "nome": "Mercador Ambulante",
+      "arquivo": "mp3/npcs/npcs_0005.mp3"
+    },
+    {
+      "id": "npcs_0006",
+      "nome": "Ancião Sábio",
+      "arquivo": "mp3/npcs/npcs_0006.mp3"
+    },
+    {
+      "id": "npcs_0007",
+      "nome": "Sacerdotisa",
+      "arquivo": "mp3/npcs/npcs_0007.mp3"
+    },
+    {
+      "id": "npcs_0008",
+      "nome": "Ferreiro Veterano",
+      "arquivo": "mp3/npcs/npcs_0008.mp3"
+    },
+    {
+      "id": "npcs_0009",
+      "nome": "Bardo Viajante",
+      "arquivo": "mp3/npcs/npcs_0009.mp3"
+    },
+    {
+      "id": "npcs_0010",
+      "nome": "Informante das Sombras",
+      "arquivo": "mp3/npcs/npcs_0010.mp3"
+    },
+    {
+      "id": "npcs_0011",
+      "nome": "Narrador Épico #2",
+      "arquivo": "mp3/npcs/npcs_0011.mp3"
+    },
+    {
+      "id": "npcs_0012",
+      "nome": "Narrador Sombrio #2",
+      "arquivo": "mp3/npcs/npcs_0012.mp3"
+    },
+    {
+      "id": "npcs_0013",
+      "nome": "Taverneiro #2",
+      "arquivo": "mp3/npcs/npcs_0013.mp3"
+    },
+    {
+      "id": "npcs_0014",
+      "nome": "Guarda da Cidade #2",
+      "arquivo": "mp3/npcs/npcs_0014.mp3"
+    },
+    {
+      "id": "npcs_0015",
+      "nome": "Mercador Ambulante #2",
+      "arquivo": "mp3/npcs/npcs_0015.mp3"
+    },
+    {
+      "id": "npcs_0016",
+      "nome": "Ancião Sábio #2",
+      "arquivo": "mp3/npcs/npcs_0016.mp3"
+    },
+    {
+      "id": "npcs_0017",
+      "nome": "Sacerdotisa #2",
+      "arquivo": "mp3/npcs/npcs_0017.mp3"
+    },
+    {
+      "id": "npcs_0018",
+      "nome": "Ferreiro Veterano #2",
+      "arquivo": "mp3/npcs/npcs_0018.mp3"
+    },
+    {
+      "id": "npcs_0019",
+      "nome": "Bardo Viajante #2",
+      "arquivo": "mp3/npcs/npcs_0019.mp3"
+    },
+    {
+      "id": "npcs_0020",
+      "nome": "Informante das Sombras #2",
+      "arquivo": "mp3/npcs/npcs_0020.mp3"
+    },
+    {
+      "id": "npcs_0021",
+      "nome": "Narrador Épico #3",
+      "arquivo": "mp3/npcs/npcs_0021.mp3"
+    },
+    {
+      "id": "npcs_0022",
+      "nome": "Narrador Sombrio #3",
+      "arquivo": "mp3/npcs/npcs_0022.mp3"
+    },
+    {
+      "id": "npcs_0023",
+      "nome": "Taverneiro #3",
+      "arquivo": "mp3/npcs/npcs_0023.mp3"
+    },
+    {
+      "id": "npcs_0024",
+      "nome": "Guarda da Cidade #3",
+      "arquivo": "mp3/npcs/npcs_0024.mp3"
+    },
+    {
+      "id": "npcs_0025",
+      "nome": "Mercador Ambulante #3",
+      "arquivo": "mp3/npcs/npcs_0025.mp3"
+    },
+    {
+      "id": "npcs_0026",
+      "nome": "Ancião Sábio #3",
+      "arquivo": "mp3/npcs/npcs_0026.mp3"
+    },
+    {
+      "id": "npcs_0027",
+      "nome": "Sacerdotisa #3",
+      "arquivo": "mp3/npcs/npcs_0027.mp3"
+    },
+    {
+      "id": "npcs_0028",
+      "nome": "Ferreiro Veterano #3",
+      "arquivo": "mp3/npcs/npcs_0028.mp3"
+    },
+    {
+      "id": "npcs_0029",
+      "nome": "Bardo Viajante #3",
+      "arquivo": "mp3/npcs/npcs_0029.mp3"
+    },
+    {
+      "id": "npcs_0030",
+      "nome": "Informante das Sombras #3",
+      "arquivo": "mp3/npcs/npcs_0030.mp3"
+    },
+    {
+      "id": "npcs_0031",
+      "nome": "Narrador Épico #4",
+      "arquivo": "mp3/npcs/npcs_0031.mp3"
+    },
+    {
+      "id": "npcs_0032",
+      "nome": "Narrador Sombrio #4",
+      "arquivo": "mp3/npcs/npcs_0032.mp3"
+    },
+    {
+      "id": "npcs_0033",
+      "nome": "Taverneiro #4",
+      "arquivo": "mp3/npcs/npcs_0033.mp3"
+    },
+    {
+      "id": "npcs_0034",
+      "nome": "Guarda da Cidade #4",
+      "arquivo": "mp3/npcs/npcs_0034.mp3"
+    },
+    {
+      "id": "npcs_0035",
+      "nome": "Mercador Ambulante #4",
+      "arquivo": "mp3/npcs/npcs_0035.mp3"
+    },
+    {
+      "id": "npcs_0036",
+      "nome": "Ancião Sábio #4",
+      "arquivo": "mp3/npcs/npcs_0036.mp3"
+    },
+    {
+      "id": "npcs_0037",
+      "nome": "Sacerdotisa #4",
+      "arquivo": "mp3/npcs/npcs_0037.mp3"
+    },
+    {
+      "id": "npcs_0038",
+      "nome": "Ferreiro Veterano #4",
+      "arquivo": "mp3/npcs/npcs_0038.mp3"
+    },
+    {
+      "id": "npcs_0039",
+      "nome": "Bardo Viajante #4",
+      "arquivo": "mp3/npcs/npcs_0039.mp3"
+    },
+    {
+      "id": "npcs_0040",
+      "nome": "Informante das Sombras #4",
+      "arquivo": "mp3/npcs/npcs_0040.mp3"
+    },
+    {
+      "id": "npcs_0041",
+      "nome": "Narrador Épico #5",
+      "arquivo": "mp3/npcs/npcs_0041.mp3"
+    },
+    {
+      "id": "npcs_0042",
+      "nome": "Narrador Sombrio #5",
+      "arquivo": "mp3/npcs/npcs_0042.mp3"
+    },
+    {
+      "id": "npcs_0043",
+      "nome": "Taverneiro #5",
+      "arquivo": "mp3/npcs/npcs_0043.mp3"
+    },
+    {
+      "id": "npcs_0044",
+      "nome": "Guarda da Cidade #5",
+      "arquivo": "mp3/npcs/npcs_0044.mp3"
+    },
+    {
+      "id": "npcs_0045",
+      "nome": "Mercador Ambulante #5",
+      "arquivo": "mp3/npcs/npcs_0045.mp3"
+    },
+    {
+      "id": "npcs_0046",
+      "nome": "Ancião Sábio #5",
+      "arquivo": "mp3/npcs/npcs_0046.mp3"
+    },
+    {
+      "id": "npcs_0047",
+      "nome": "Sacerdotisa #5",
+      "arquivo": "mp3/npcs/npcs_0047.mp3"
+    },
+    {
+      "id": "npcs_0048",
+      "nome": "Ferreiro Veterano #5",
+      "arquivo": "mp3/npcs/npcs_0048.mp3"
+    },
+    {
+      "id": "npcs_0049",
+      "nome": "Bardo Viajante #5",
+      "arquivo": "mp3/npcs/npcs_0049.mp3"
+    },
+    {
+      "id": "npcs_0050",
+      "nome": "Informante das Sombras #5",
+      "arquivo": "mp3/npcs/npcs_0050.mp3"
+    },
+    {
+      "id": "npcs_0051",
+      "nome": "Narrador Épico #6",
+      "arquivo": "mp3/npcs/npcs_0051.mp3"
+    },
+    {
+      "id": "npcs_0052",
+      "nome": "Narrador Sombrio #6",
+      "arquivo": "mp3/npcs/npcs_0052.mp3"
+    },
+    {
+      "id": "npcs_0053",
+      "nome": "Taverneiro #6",
+      "arquivo": "mp3/npcs/npcs_0053.mp3"
+    },
+    {
+      "id": "npcs_0054",
+      "nome": "Guarda da Cidade #6",
+      "arquivo": "mp3/npcs/npcs_0054.mp3"
+    },
+    {
+      "id": "npcs_0055",
+      "nome": "Mercador Ambulante #6",
+      "arquivo": "mp3/npcs/npcs_0055.mp3"
+    },
+    {
+      "id": "npcs_0056",
+      "nome": "Ancião Sábio #6",
+      "arquivo": "mp3/npcs/npcs_0056.mp3"
+    },
+    {
+      "id": "npcs_0057",
+      "nome": "Sacerdotisa #6",
+      "arquivo": "mp3/npcs/npcs_0057.mp3"
+    },
+    {
+      "id": "npcs_0058",
+      "nome": "Ferreiro Veterano #6",
+      "arquivo": "mp3/npcs/npcs_0058.mp3"
+    },
+    {
+      "id": "npcs_0059",
+      "nome": "Bardo Viajante #6",
+      "arquivo": "mp3/npcs/npcs_0059.mp3"
+    },
+    {
+      "id": "npcs_0060",
+      "nome": "Informante das Sombras #6",
+      "arquivo": "mp3/npcs/npcs_0060.mp3"
+    },
+    {
+      "id": "npcs_0061",
+      "nome": "Narrador Épico #7",
+      "arquivo": "mp3/npcs/npcs_0061.mp3"
+    },
+    {
+      "id": "npcs_0062",
+      "nome": "Narrador Sombrio #7",
+      "arquivo": "mp3/npcs/npcs_0062.mp3"
+    },
+    {
+      "id": "npcs_0063",
+      "nome": "Taverneiro #7",
+      "arquivo": "mp3/npcs/npcs_0063.mp3"
+    },
+    {
+      "id": "npcs_0064",
+      "nome": "Guarda da Cidade #7",
+      "arquivo": "mp3/npcs/npcs_0064.mp3"
+    },
+    {
+      "id": "npcs_0065",
+      "nome": "Mercador Ambulante #7",
+      "arquivo": "mp3/npcs/npcs_0065.mp3"
+    },
+    {
+      "id": "npcs_0066",
+      "nome": "Ancião Sábio #7",
+      "arquivo": "mp3/npcs/npcs_0066.mp3"
+    },
+    {
+      "id": "npcs_0067",
+      "nome": "Sacerdotisa #7",
+      "arquivo": "mp3/npcs/npcs_0067.mp3"
+    },
+    {
+      "id": "npcs_0068",
+      "nome": "Ferreiro Veterano #7",
+      "arquivo": "mp3/npcs/npcs_0068.mp3"
+    },
+    {
+      "id": "npcs_0069",
+      "nome": "Bardo Viajante #7",
+      "arquivo": "mp3/npcs/npcs_0069.mp3"
+    },
+    {
+      "id": "npcs_0070",
+      "nome": "Informante das Sombras #7",
+      "arquivo": "mp3/npcs/npcs_0070.mp3"
+    },
+    {
+      "id": "npcs_0071",
+      "nome": "Narrador Épico #8",
+      "arquivo": "mp3/npcs/npcs_0071.mp3"
+    },
+    {
+      "id": "npcs_0072",
+      "nome": "Narrador Sombrio #8",
+      "arquivo": "mp3/npcs/npcs_0072.mp3"
+    },
+    {
+      "id": "npcs_0073",
+      "nome": "Taverneiro #8",
+      "arquivo": "mp3/npcs/npcs_0073.mp3"
+    },
+    {
+      "id": "npcs_0074",
+      "nome": "Guarda da Cidade #8",
+      "arquivo": "mp3/npcs/npcs_0074.mp3"
+    },
+    {
+      "id": "npcs_0075",
+      "nome": "Mercador Ambulante #8",
+      "arquivo": "mp3/npcs/npcs_0075.mp3"
+    },
+    {
+      "id": "npcs_0076",
+      "nome": "Ancião Sábio #8",
+      "arquivo": "mp3/npcs/npcs_0076.mp3"
+    },
+    {
+      "id": "npcs_0077",
+      "nome": "Sacerdotisa #8",
+      "arquivo": "mp3/npcs/npcs_0077.mp3"
+    },
+    {
+      "id": "npcs_0078",
+      "nome": "Ferreiro Veterano #8",
+      "arquivo": "mp3/npcs/npcs_0078.mp3"
+    },
+    {
+      "id": "npcs_0079",
+      "nome": "Bardo Viajante #8",
+      "arquivo": "mp3/npcs/npcs_0079.mp3"
+    },
+    {
+      "id": "npcs_0080",
+      "nome": "Informante das Sombras #8",
+      "arquivo": "mp3/npcs/npcs_0080.mp3"
+    },
+    {
+      "id": "npcs_0081",
+      "nome": "Narrador Épico #9",
+      "arquivo": "mp3/npcs/npcs_0081.mp3"
+    },
+    {
+      "id": "npcs_0082",
+      "nome": "Narrador Sombrio #9",
+      "arquivo": "mp3/npcs/npcs_0082.mp3"
+    },
+    {
+      "id": "npcs_0083",
+      "nome": "Taverneiro #9",
+      "arquivo": "mp3/npcs/npcs_0083.mp3"
+    },
+    {
+      "id": "npcs_0084",
+      "nome": "Guarda da Cidade #9",
+      "arquivo": "mp3/npcs/npcs_0084.mp3"
+    },
+    {
+      "id": "npcs_0085",
+      "nome": "Mercador Ambulante #9",
+      "arquivo": "mp3/npcs/npcs_0085.mp3"
+    },
+    {
+      "id": "npcs_0086",
+      "nome": "Ancião Sábio #9",
+      "arquivo": "mp3/npcs/npcs_0086.mp3"
+    },
+    {
+      "id": "npcs_0087",
+      "nome": "Sacerdotisa #9",
+      "arquivo": "mp3/npcs/npcs_0087.mp3"
+    },
+    {
+      "id": "npcs_0088",
+      "nome": "Ferreiro Veterano #9",
+      "arquivo": "mp3/npcs/npcs_0088.mp3"
+    },
+    {
+      "id": "npcs_0089",
+      "nome": "Bardo Viajante #9",
+      "arquivo": "mp3/npcs/npcs_0089.mp3"
+    },
+    {
+      "id": "npcs_0090",
+      "nome": "Informante das Sombras #9",
+      "arquivo": "mp3/npcs/npcs_0090.mp3"
+    },
+    {
+      "id": "npcs_0091",
+      "nome": "Narrador Épico #10",
+      "arquivo": "mp3/npcs/npcs_0091.mp3"
+    },
+    {
+      "id": "npcs_0092",
+      "nome": "Narrador Sombrio #10",
+      "arquivo": "mp3/npcs/npcs_0092.mp3"
+    },
+    {
+      "id": "npcs_0093",
+      "nome": "Taverneiro #10",
+      "arquivo": "mp3/npcs/npcs_0093.mp3"
+    },
+    {
+      "id": "npcs_0094",
+      "nome": "Guarda da Cidade #10",
+      "arquivo": "mp3/npcs/npcs_0094.mp3"
+    },
+    {
+      "id": "npcs_0095",
+      "nome": "Mercador Ambulante #10",
+      "arquivo": "mp3/npcs/npcs_0095.mp3"
+    },
+    {
+      "id": "npcs_0096",
+      "nome": "Ancião Sábio #10",
+      "arquivo": "mp3/npcs/npcs_0096.mp3"
+    },
+    {
+      "id": "npcs_0097",
+      "nome": "Sacerdotisa #10",
+      "arquivo": "mp3/npcs/npcs_0097.mp3"
+    },
+    {
+      "id": "npcs_0098",
+      "nome": "Ferreiro Veterano #10",
+      "arquivo": "mp3/npcs/npcs_0098.mp3"
+    },
+    {
+      "id": "npcs_0099",
+      "nome": "Bardo Viajante #10",
+      "arquivo": "mp3/npcs/npcs_0099.mp3"
+    },
+    {
+      "id": "npcs_0100",
+      "nome": "Informante das Sombras #10",
+      "arquivo": "mp3/npcs/npcs_0100.mp3"
+    },
+    {
+      "id": "npcs_0101",
+      "nome": "Narrador Épico #11",
+      "arquivo": "mp3/npcs/npcs_0101.mp3"
+    },
+    {
+      "id": "npcs_0102",
+      "nome": "Narrador Sombrio #11",
+      "arquivo": "mp3/npcs/npcs_0102.mp3"
+    },
+    {
+      "id": "npcs_0103",
+      "nome": "Taverneiro #11",
+      "arquivo": "mp3/npcs/npcs_0103.mp3"
+    },
+    {
+      "id": "npcs_0104",
+      "nome": "Guarda da Cidade #11",
+      "arquivo": "mp3/npcs/npcs_0104.mp3"
+    },
+    {
+      "id": "npcs_0105",
+      "nome": "Mercador Ambulante #11",
+      "arquivo": "mp3/npcs/npcs_0105.mp3"
+    },
+    {
+      "id": "npcs_0106",
+      "nome": "Ancião Sábio #11",
+      "arquivo": "mp3/npcs/npcs_0106.mp3"
+    },
+    {
+      "id": "npcs_0107",
+      "nome": "Sacerdotisa #11",
+      "arquivo": "mp3/npcs/npcs_0107.mp3"
+    },
+    {
+      "id": "npcs_0108",
+      "nome": "Ferreiro Veterano #11",
+      "arquivo": "mp3/npcs/npcs_0108.mp3"
+    },
+    {
+      "id": "npcs_0109",
+      "nome": "Bardo Viajante #11",
+      "arquivo": "mp3/npcs/npcs_0109.mp3"
+    },
+    {
+      "id": "npcs_0110",
+      "nome": "Informante das Sombras #11",
+      "arquivo": "mp3/npcs/npcs_0110.mp3"
+    },
+    {
+      "id": "npcs_0111",
+      "nome": "Narrador Épico #12",
+      "arquivo": "mp3/npcs/npcs_0111.mp3"
+    },
+    {
+      "id": "npcs_0112",
+      "nome": "Narrador Sombrio #12",
+      "arquivo": "mp3/npcs/npcs_0112.mp3"
+    },
+    {
+      "id": "npcs_0113",
+      "nome": "Taverneiro #12",
+      "arquivo": "mp3/npcs/npcs_0113.mp3"
+    },
+    {
+      "id": "npcs_0114",
+      "nome": "Guarda da Cidade #12",
+      "arquivo": "mp3/npcs/npcs_0114.mp3"
+    },
+    {
+      "id": "npcs_0115",
+      "nome": "Mercador Ambulante #12",
+      "arquivo": "mp3/npcs/npcs_0115.mp3"
+    },
+    {
+      "id": "npcs_0116",
+      "nome": "Ancião Sábio #12",
+      "arquivo": "mp3/npcs/npcs_0116.mp3"
+    },
+    {
+      "id": "npcs_0117",
+      "nome": "Sacerdotisa #12",
+      "arquivo": "mp3/npcs/npcs_0117.mp3"
+    },
+    {
+      "id": "npcs_0118",
+      "nome": "Ferreiro Veterano #12",
+      "arquivo": "mp3/npcs/npcs_0118.mp3"
+    },
+    {
+      "id": "npcs_0119",
+      "nome": "Bardo Viajante #12",
+      "arquivo": "mp3/npcs/npcs_0119.mp3"
+    },
+    {
+      "id": "npcs_0120",
+      "nome": "Informante das Sombras #12",
+      "arquivo": "mp3/npcs/npcs_0120.mp3"
+    },
+    {
+      "id": "npcs_0121",
+      "nome": "Narrador Épico #13",
+      "arquivo": "mp3/npcs/npcs_0121.mp3"
+    },
+    {
+      "id": "npcs_0122",
+      "nome": "Narrador Sombrio #13",
+      "arquivo": "mp3/npcs/npcs_0122.mp3"
+    },
+    {
+      "id": "npcs_0123",
+      "nome": "Taverneiro #13",
+      "arquivo": "mp3/npcs/npcs_0123.mp3"
+    },
+    {
+      "id": "npcs_0124",
+      "nome": "Guarda da Cidade #13",
+      "arquivo": "mp3/npcs/npcs_0124.mp3"
+    },
+    {
+      "id": "npcs_0125",
+      "nome": "Mercador Ambulante #13",
+      "arquivo": "mp3/npcs/npcs_0125.mp3"
+    },
+    {
+      "id": "npcs_0126",
+      "nome": "Ancião Sábio #13",
+      "arquivo": "mp3/npcs/npcs_0126.mp3"
+    },
+    {
+      "id": "npcs_0127",
+      "nome": "Sacerdotisa #13",
+      "arquivo": "mp3/npcs/npcs_0127.mp3"
+    },
+    {
+      "id": "npcs_0128",
+      "nome": "Ferreiro Veterano #13",
+      "arquivo": "mp3/npcs/npcs_0128.mp3"
+    },
+    {
+      "id": "npcs_0129",
+      "nome": "Bardo Viajante #13",
+      "arquivo": "mp3/npcs/npcs_0129.mp3"
+    },
+    {
+      "id": "npcs_0130",
+      "nome": "Informante das Sombras #13",
+      "arquivo": "mp3/npcs/npcs_0130.mp3"
+    },
+    {
+      "id": "npcs_0131",
+      "nome": "Narrador Épico #14",
+      "arquivo": "mp3/npcs/npcs_0131.mp3"
+    },
+    {
+      "id": "npcs_0132",
+      "nome": "Narrador Sombrio #14",
+      "arquivo": "mp3/npcs/npcs_0132.mp3"
+    },
+    {
+      "id": "npcs_0133",
+      "nome": "Taverneiro #14",
+      "arquivo": "mp3/npcs/npcs_0133.mp3"
+    },
+    {
+      "id": "npcs_0134",
+      "nome": "Guarda da Cidade #14",
+      "arquivo": "mp3/npcs/npcs_0134.mp3"
+    },
+    {
+      "id": "npcs_0135",
+      "nome": "Mercador Ambulante #14",
+      "arquivo": "mp3/npcs/npcs_0135.mp3"
+    },
+    {
+      "id": "npcs_0136",
+      "nome": "Ancião Sábio #14",
+      "arquivo": "mp3/npcs/npcs_0136.mp3"
+    },
+    {
+      "id": "npcs_0137",
+      "nome": "Sacerdotisa #14",
+      "arquivo": "mp3/npcs/npcs_0137.mp3"
+    },
+    {
+      "id": "npcs_0138",
+      "nome": "Ferreiro Veterano #14",
+      "arquivo": "mp3/npcs/npcs_0138.mp3"
+    },
+    {
+      "id": "npcs_0139",
+      "nome": "Bardo Viajante #14",
+      "arquivo": "mp3/npcs/npcs_0139.mp3"
+    },
+    {
+      "id": "npcs_0140",
+      "nome": "Informante das Sombras #14",
+      "arquivo": "mp3/npcs/npcs_0140.mp3"
+    },
+    {
+      "id": "npcs_0141",
+      "nome": "Narrador Épico #15",
+      "arquivo": "mp3/npcs/npcs_0141.mp3"
+    },
+    {
+      "id": "npcs_0142",
+      "nome": "Narrador Sombrio #15",
+      "arquivo": "mp3/npcs/npcs_0142.mp3"
+    },
+    {
+      "id": "npcs_0143",
+      "nome": "Taverneiro #15",
+      "arquivo": "mp3/npcs/npcs_0143.mp3"
+    },
+    {
+      "id": "npcs_0144",
+      "nome": "Guarda da Cidade #15",
+      "arquivo": "mp3/npcs/npcs_0144.mp3"
+    },
+    {
+      "id": "npcs_0145",
+      "nome": "Mercador Ambulante #15",
+      "arquivo": "mp3/npcs/npcs_0145.mp3"
+    },
+    {
+      "id": "npcs_0146",
+      "nome": "Ancião Sábio #15",
+      "arquivo": "mp3/npcs/npcs_0146.mp3"
+    },
+    {
+      "id": "npcs_0147",
+      "nome": "Sacerdotisa #15",
+      "arquivo": "mp3/npcs/npcs_0147.mp3"
+    },
+    {
+      "id": "npcs_0148",
+      "nome": "Ferreiro Veterano #15",
+      "arquivo": "mp3/npcs/npcs_0148.mp3"
+    },
+    {
+      "id": "npcs_0149",
+      "nome": "Bardo Viajante #15",
+      "arquivo": "mp3/npcs/npcs_0149.mp3"
+    },
+    {
+      "id": "npcs_0150",
+      "nome": "Informante das Sombras #15",
+      "arquivo": "mp3/npcs/npcs_0150.mp3"
+    },
+    {
+      "id": "npcs_0151",
+      "nome": "Narrador Épico #16",
+      "arquivo": "mp3/npcs/npcs_0151.mp3"
+    },
+    {
+      "id": "npcs_0152",
+      "nome": "Narrador Sombrio #16",
+      "arquivo": "mp3/npcs/npcs_0152.mp3"
+    },
+    {
+      "id": "npcs_0153",
+      "nome": "Taverneiro #16",
+      "arquivo": "mp3/npcs/npcs_0153.mp3"
+    },
+    {
+      "id": "npcs_0154",
+      "nome": "Guarda da Cidade #16",
+      "arquivo": "mp3/npcs/npcs_0154.mp3"
+    },
+    {
+      "id": "npcs_0155",
+      "nome": "Mercador Ambulante #16",
+      "arquivo": "mp3/npcs/npcs_0155.mp3"
+    },
+    {
+      "id": "npcs_0156",
+      "nome": "Ancião Sábio #16",
+      "arquivo": "mp3/npcs/npcs_0156.mp3"
+    },
+    {
+      "id": "npcs_0157",
+      "nome": "Sacerdotisa #16",
+      "arquivo": "mp3/npcs/npcs_0157.mp3"
+    },
+    {
+      "id": "npcs_0158",
+      "nome": "Ferreiro Veterano #16",
+      "arquivo": "mp3/npcs/npcs_0158.mp3"
+    },
+    {
+      "id": "npcs_0159",
+      "nome": "Bardo Viajante #16",
+      "arquivo": "mp3/npcs/npcs_0159.mp3"
+    },
+    {
+      "id": "npcs_0160",
+      "nome": "Informante das Sombras #16",
+      "arquivo": "mp3/npcs/npcs_0160.mp3"
+    },
+    {
+      "id": "npcs_0161",
+      "nome": "Narrador Épico #17",
+      "arquivo": "mp3/npcs/npcs_0161.mp3"
+    },
+    {
+      "id": "npcs_0162",
+      "nome": "Narrador Sombrio #17",
+      "arquivo": "mp3/npcs/npcs_0162.mp3"
+    },
+    {
+      "id": "npcs_0163",
+      "nome": "Taverneiro #17",
+      "arquivo": "mp3/npcs/npcs_0163.mp3"
+    },
+    {
+      "id": "npcs_0164",
+      "nome": "Guarda da Cidade #17",
+      "arquivo": "mp3/npcs/npcs_0164.mp3"
+    },
+    {
+      "id": "npcs_0165",
+      "nome": "Mercador Ambulante #17",
+      "arquivo": "mp3/npcs/npcs_0165.mp3"
+    },
+    {
+      "id": "npcs_0166",
+      "nome": "Ancião Sábio #17",
+      "arquivo": "mp3/npcs/npcs_0166.mp3"
+    },
+    {
+      "id": "npcs_0167",
+      "nome": "Sacerdotisa #17",
+      "arquivo": "mp3/npcs/npcs_0167.mp3"
+    },
+    {
+      "id": "npcs_0168",
+      "nome": "Ferreiro Veterano #17",
+      "arquivo": "mp3/npcs/npcs_0168.mp3"
+    },
+    {
+      "id": "npcs_0169",
+      "nome": "Bardo Viajante #17",
+      "arquivo": "mp3/npcs/npcs_0169.mp3"
+    },
+    {
+      "id": "npcs_0170",
+      "nome": "Informante das Sombras #17",
+      "arquivo": "mp3/npcs/npcs_0170.mp3"
+    },
+    {
+      "id": "npcs_0171",
+      "nome": "Narrador Épico #18",
+      "arquivo": "mp3/npcs/npcs_0171.mp3"
+    },
+    {
+      "id": "npcs_0172",
+      "nome": "Narrador Sombrio #18",
+      "arquivo": "mp3/npcs/npcs_0172.mp3"
+    },
+    {
+      "id": "npcs_0173",
+      "nome": "Taverneiro #18",
+      "arquivo": "mp3/npcs/npcs_0173.mp3"
+    },
+    {
+      "id": "npcs_0174",
+      "nome": "Guarda da Cidade #18",
+      "arquivo": "mp3/npcs/npcs_0174.mp3"
+    },
+    {
+      "id": "npcs_0175",
+      "nome": "Mercador Ambulante #18",
+      "arquivo": "mp3/npcs/npcs_0175.mp3"
+    },
+    {
+      "id": "npcs_0176",
+      "nome": "Ancião Sábio #18",
+      "arquivo": "mp3/npcs/npcs_0176.mp3"
+    },
+    {
+      "id": "npcs_0177",
+      "nome": "Sacerdotisa #18",
+      "arquivo": "mp3/npcs/npcs_0177.mp3"
+    },
+    {
+      "id": "npcs_0178",
+      "nome": "Ferreiro Veterano #18",
+      "arquivo": "mp3/npcs/npcs_0178.mp3"
+    },
+    {
+      "id": "npcs_0179",
+      "nome": "Bardo Viajante #18",
+      "arquivo": "mp3/npcs/npcs_0179.mp3"
+    },
+    {
+      "id": "npcs_0180",
+      "nome": "Informante das Sombras #18",
+      "arquivo": "mp3/npcs/npcs_0180.mp3"
+    },
+    {
+      "id": "npcs_0181",
+      "nome": "Narrador Épico #19",
+      "arquivo": "mp3/npcs/npcs_0181.mp3"
+    },
+    {
+      "id": "npcs_0182",
+      "nome": "Narrador Sombrio #19",
+      "arquivo": "mp3/npcs/npcs_0182.mp3"
+    },
+    {
+      "id": "npcs_0183",
+      "nome": "Taverneiro #19",
+      "arquivo": "mp3/npcs/npcs_0183.mp3"
+    },
+    {
+      "id": "npcs_0184",
+      "nome": "Guarda da Cidade #19",
+      "arquivo": "mp3/npcs/npcs_0184.mp3"
+    },
+    {
+      "id": "npcs_0185",
+      "nome": "Mercador Ambulante #19",
+      "arquivo": "mp3/npcs/npcs_0185.mp3"
+    },
+    {
+      "id": "npcs_0186",
+      "nome": "Ancião Sábio #19",
+      "arquivo": "mp3/npcs/npcs_0186.mp3"
+    },
+    {
+      "id": "npcs_0187",
+      "nome": "Sacerdotisa #19",
+      "arquivo": "mp3/npcs/npcs_0187.mp3"
+    },
+    {
+      "id": "npcs_0188",
+      "nome": "Ferreiro Veterano #19",
+      "arquivo": "mp3/npcs/npcs_0188.mp3"
+    },
+    {
+      "id": "npcs_0189",
+      "nome": "Bardo Viajante #19",
+      "arquivo": "mp3/npcs/npcs_0189.mp3"
+    },
+    {
+      "id": "npcs_0190",
+      "nome": "Informante das Sombras #19",
+      "arquivo": "mp3/npcs/npcs_0190.mp3"
+    },
+    {
+      "id": "npcs_0191",
+      "nome": "Narrador Épico #20",
+      "arquivo": "mp3/npcs/npcs_0191.mp3"
+    },
+    {
+      "id": "npcs_0192",
+      "nome": "Narrador Sombrio #20",
+      "arquivo": "mp3/npcs/npcs_0192.mp3"
+    },
+    {
+      "id": "npcs_0193",
+      "nome": "Taverneiro #20",
+      "arquivo": "mp3/npcs/npcs_0193.mp3"
+    },
+    {
+      "id": "npcs_0194",
+      "nome": "Guarda da Cidade #20",
+      "arquivo": "mp3/npcs/npcs_0194.mp3"
+    },
+    {
+      "id": "npcs_0195",
+      "nome": "Mercador Ambulante #20",
+      "arquivo": "mp3/npcs/npcs_0195.mp3"
+    },
+    {
+      "id": "npcs_0196",
+      "nome": "Ancião Sábio #20",
+      "arquivo": "mp3/npcs/npcs_0196.mp3"
+    },
+    {
+      "id": "npcs_0197",
+      "nome": "Sacerdotisa #20",
+      "arquivo": "mp3/npcs/npcs_0197.mp3"
+    },
+    {
+      "id": "npcs_0198",
+      "nome": "Ferreiro Veterano #20",
+      "arquivo": "mp3/npcs/npcs_0198.mp3"
+    },
+    {
+      "id": "npcs_0199",
+      "nome": "Bardo Viajante #20",
+      "arquivo": "mp3/npcs/npcs_0199.mp3"
+    },
+    {
+      "id": "npcs_0200",
+      "nome": "Informante das Sombras #20",
+      "arquivo": "mp3/npcs/npcs_0200.mp3"
+    }
+  ]
 }
